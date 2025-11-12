@@ -46,7 +46,4 @@
   @apply bg-gray-400;
 }
 
-/* Smooth transitions */
-* {
-  @apply transition-colors duration-200;
-}
+/* Smooth transitions - applied per component instead of globally */
